@@ -48,5 +48,6 @@ public class AccountRegristrationTest extends BaseClass{
 		logger.info("Finished***");
 	}
 	//My NAME IS ASHRAR KHAN
+	//Code commit from login page branch
 	
 }
