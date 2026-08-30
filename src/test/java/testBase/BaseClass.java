@@ -58,7 +58,6 @@ public Properties p;
 			switch(br.toLowerCase()) {
 			case "chrome": cap.setBrowserName("chrome");break;
 			case "edge": cap.setBrowserName("edge"); break;
-			case "firefox" : cap.setBrowserName("firefox");break;
 			
 			default:System.out.println("No MATCHING BROWSER");return;
 			}
@@ -68,19 +67,13 @@ public Properties p;
 			switch(br.toLowerCase()) {
 			case "chrome":driver= new ChromeDriver();break;
 			case "edge":driver = new EdgeDriver();break;
-			case "firefox":driver = new FirefoxDriver();break;
-			
 			default:System.out.println("Invalid browser name.."); return;
 			}	
-		}
-		
-		
-		
-		
-		
+		}		
 		driver.manage().deleteAllCookies();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		driver.get(p.getProperty("appUrl"));
+		driver.manage().window().maximize();
 	}
 	  
 	

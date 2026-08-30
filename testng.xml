@@ -5,7 +5,7 @@
 <listener class-name="utilities.ExtentReportManager"></listener>
 </listeners>
   <test thread-count="5" name="Test">
-  <parameter name="browser" value="chrome"/>
+  <parameter name="browser" value="CHROME"/>
   <parameter name="os" value="windows"/>
     <classes>
       <class name="testCase.AccountRegristrationTest"/>

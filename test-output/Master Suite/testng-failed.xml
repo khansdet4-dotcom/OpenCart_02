@@ -6,7 +6,7 @@
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <parameter name="os" value="windows"/>
-    <parameter name="browser" value="chrome"/>
+    <parameter name="browser" value="firefox"/>
     <classes>
       <class name="testCase.AccountRegristrationTest">
         <methods>
@@ -15,13 +15,6 @@
           <include name="verify_account_regristration"/>
         </methods>
       </class> <!-- testCase.AccountRegristrationTest -->
-      <class name="testCase.TC_001_LoginTest">
-        <methods>
-          <include name="tearDown"/>
-          <include name="verify_login"/>
-          <include name="setUp"/>
-        </methods>
-      </class> <!-- testCase.TC_001_LoginTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Master Suite] -->
