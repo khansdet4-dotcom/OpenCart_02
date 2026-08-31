@@ -8,5 +8,6 @@ utilities\ExtentReportManager.class
 pageObject\Login.class
 utilities\DataProviders.class
 pageObject\AccountRegistrationPage.class
+testCase\TC_003_LLL.class
 pageObject\BasePage.class
 pageObject\HomePage.class
